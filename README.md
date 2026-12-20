@@ -8,6 +8,7 @@ tests, the unknowns, and the failure cases alongside the results.
 
 | 60-second evidence | Measured |
 |---|---|
+| [Jalid ColdChain](https://github.com/sharifalmahmodi/jalid-coldchain) — logistics platform — cold-chain dispatch, JALID algorithm | 90.7% usable doses / 80.3% worst-band coverage on held-out benchmark (real OSM facilities + temperatures, simulation) |
 | [Rujoo Learn](https://github.com/sharifalmahmodi/rujoo-learn) — education platform for catch-up after interrupted schooling, RUJOO algorithm | AUC 0.734 on 283k real interactions · simulator +19.6% retained vs curriculum order (labelled simulation) · scorecard 99/100 |
 | [Siyaj سياج](https://github.com/sharifalmahmodi/siyaj-shield) — Arab brand-impersonation shield, TAQLID cross-script lookalike scoring | TAQLID AUC 0.998 vs 0.744 Levenshtein · scorecard 99/100 |
 | [Munawaba](https://github.com/sharifalmahmodi/munawaba-grid) — fair operations platform for ampere-subscription microgrids — MUNAWABA dispatch | worst feeder 69.4% vs 63.5% load-following across six Arab cities |
