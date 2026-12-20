@@ -8,6 +8,7 @@ tests, the unknowns, and the failure cases alongside the results.
 
 | 60-second evidence | Measured |
 |---|---|
+| [BirGate](https://github.com/sharifalmahmodi/birgate) — which wells go dry in 180 days, and which village gets the crew first? | Leave-well-out AUC 0.883 on 1,609 real USGS wells (31,477 samples) · NAWBA crew allocation beats probability-only order in 48-snapshot backtest (0.276 vs 0.244) · Arabic well sheet · 12 tests |
 | [Unforkable Audit](https://github.com/sharifalmahmodi/unforkable-audit) — who can actually ship a fix if a maintainer disappears? | 239 tests · 222-package pre-registered benchmark · 71/78 critical findings human-validated, all true |
 | [Wuduh](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) — Arabic plain-language release gate | BAREC test MAE 1.695 · QWK 0.711 · within-2 levels 76.5% · 19 tests, CI green |
 | [HeatShift Guard](https://github.com/sharifalmahmodi/heatshift-guard) — plan shifts around measured heat, not a fixed clock | Held-out-city WBGT MAE 0.69 °C (0.26 with wind) · 960-day policy backtest: 19.7 vs 284.3 violation-min/day · 22 tests |
@@ -47,6 +48,14 @@ No single continuity score, deliberately. A green number built on unknown
 publish authority would be worse than no number.
 
 ## Selected work
+
+**[BirGate](https://github.com/sharifalmahmodi/birgate)**
+— well-drying gate and crew allocation for sparse tape-reading well
+networks. Predicts 180-day critical-crossing probability (AUC 0.883
+leave-well-out, 1,609 USGS wells), adapted Maillet recession measured
+before/after, original NAWBA allocation with district equity floor,
+Arabic well sheet, MEASURE_FIRST refusal for short histories. Offline,
+zero dependencies.
 
 **[Wuduh — Arabic Plain-Language Gate](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language)**
 — Arabic official text is written far above the reading level of the
