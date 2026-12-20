@@ -8,6 +8,7 @@ tests, the unknowns, and the failure cases alongside the results.
 
 | 60-second evidence | Measured |
 |---|---|
+| [JaradGate](https://github.com/sharifalmahmodi/jaradgate) — desert-locust surge gate and QAFZA team/pesticide allocation before fledging | AUC 0.796 on 12,475 FAO obs; QAFZA backtest 0.145 vs 0.089 |
 | [BirGate](https://github.com/sharifalmahmodi/birgate) — which wells go dry in 180 days, and which village gets the crew first? | Leave-well-out AUC 0.883 on 1,609 real USGS wells (31,477 samples) · NAWBA crew allocation beats probability-only order in 48-snapshot backtest (0.276 vs 0.244) · Arabic well sheet · 12 tests |
 | [Unforkable Audit](https://github.com/sharifalmahmodi/unforkable-audit) — who can actually ship a fix if a maintainer disappears? | 239 tests · 222-package pre-registered benchmark · 71/78 critical findings human-validated, all true |
 | [Wuduh](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) — Arabic plain-language release gate | BAREC test MAE 1.695 · QWK 0.711 · within-2 levels 76.5% · 19 tests, CI green |
@@ -48,6 +49,9 @@ No single continuity score, deliberately. A green number built on unknown
 publish authority would be worse than no number.
 
 ## Selected work
+
+**[JaradGate](https://github.com/sharifalmahmodi/jaradgate)**
+— offline desert-locust surge gate and QAFZA team/pesticide allocation before fledging, Arabic control sheet.
 
 **[BirGate](https://github.com/sharifalmahmodi/birgate)**
 — well-drying gate and crew allocation for sparse tape-reading well
