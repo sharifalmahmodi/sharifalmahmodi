@@ -8,6 +8,7 @@ tests, the unknowns, and the failure cases alongside the results.
 
 | 60-second evidence | Measured |
 |---|---|
+| [Munawaba](https://github.com/sharifalmahmodi/munawaba-grid) — fair operations platform for ampere-subscription microgrids — MUNAWABA dispatch | worst feeder 69.4% vs 63.5% load-following across six Arab cities |
 | [Silsila Aid](https://github.com/sharifalmahmodi/silsila-aid) — beneficiary deduplication across charities without sharing names | AUC 0.994, sibling false-link 0.23%, CLK privacy matching |
 | [Jaryan](https://github.com/sharifalmahmodi/jaryan-sync) — giant offline-first sync system, JARYAN algorithm | 685 vs 379 FIFO measured value at 25% byte budget |
 |[MawjGate](https://github.com/sharifalmahmodi/mawjgate)— last-mile cyclone decision gate for Arabian Sea coasts | segment damaging-impact probability (IBTrACS since 1980, grouped AUC 0.922, leave-North-Indian-out 0.890), boat-recall/shelter gate, MARSA allocation, Arabic sheet |
