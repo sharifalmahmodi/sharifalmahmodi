@@ -1,6 +1,6 @@
 # Sharif Al-Mahmodi
 
-### Evidence-first AI and security tools for problems the world underserves — Arabic language, extreme heat, flash floods, software trust.
+### Evidence-first AI and security tools for problems the world underserves — Arabic language, extreme heat, flash floods, dust and fog, software trust.
 
 Code can be forked. Trust, publish rights, and clean data cannot. I build
 Python tools that measure those invisible dependencies — and publish the
@@ -12,6 +12,7 @@ tests, the unknowns, and the failure cases alongside the results.
 | [Wuduh](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) — Arabic plain-language release gate | BAREC test MAE 1.695 · QWK 0.711 · within-2 levels 76.5% · 19 tests, CI green |
 | [HeatShift Guard](https://github.com/sharifalmahmodi/heatshift-guard) — plan shifts around measured heat, not a fixed clock | Held-out-city WBGT MAE 0.69 °C (0.26 with wind) · 960-day policy backtest: 19.7 vs 284.3 violation-min/day · 22 tests |
 | [WadiShield](https://github.com/sharifalmahmodi/wadishield) — should this dry wadi crossing close today? | Leave-one-basin-out AUC 0.949 on 24 real USGS arid gauges (182,602 days) · closure policy catches 74–83% of flash surges alerting 5.8–7.0% of days · 13 tests, CI green |
+| [FajrGate](https://github.com/sharifalmahmodi/fajrgate) — dust, fog or rain tomorrow: close school, delay, or normal day? | Leave-one-station-out AUC dust 0.817 / fog 0.910 / rain 0.953 on 94,579 real METAR station-days · MAFRAQ triage beats single-threshold policy · 26 tests |
 | [OpenAPI Impact Guardian](https://github.com/sharifalmahmodi/openapi-impact-guardian) — who does your API change break? | 84 rules · 103 tests · GitHub REST snapshots: 1,961 findings, 211 breaking |
 | [OSS Supply Chain Guardian](https://github.com/sharifalmahmodi/oss-supply-chain-guardian) | 5 ecosystems · OSV matching · SBOM/SARIF · 151 advisories on a real run |
 
@@ -74,6 +75,20 @@ runoff; its asymmetric-cost closure policy catches 74–83% of surges while
 alerting on 5.8–7.0% of days. The failing basin (AUC 0.382) is printed in
 the benchmark, not hidden; Arabian-wadi transfer is a pilot to validate, not
 a claim.
+
+**[FajrGate](https://github.com/sharifalmahmodi/fajrgate)**
+— The same visibility number demands opposite actions by cause: dust keeps
+children indoors all day, fog delays the start two hours, rain avoids wadis.
+FajrGate predicts tomorrow's low-visibility *cause* probabilities from
+forecast aggregates, routes them to school/road/outdoor-work actions with
+MAFRAQ (my cause-conditional triage algorithm: declared cost matrices plus
+odds-space safety inflation calibrated on held-out stations), and prints an
+Arabic RTL dawn sheet, offline. Proven leave-one-station-out on 27
+Arab/North-Africa stations (94,579 station-days, real METAR labels): dust
+AUC 0.817, fog 0.910, rain 0.953; humidity-adapted emission flux beats the
+fixed-threshold scheme (0.750 vs 0.740) after a sector-dryness variant was
+measured and rejected in the open. ERA5 forecast proxy and Yemen-pilot
+limits are printed in the README, not buried.
 
 **[OSS Supply Chain Guardian](https://github.com/sharifalmahmodi/oss-supply-chain-guardian)**
 — Inventories lockfiles across five ecosystems, matches pinned versions
