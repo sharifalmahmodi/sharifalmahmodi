@@ -1,6 +1,6 @@
 # Sharif Al-Mahmodi
 
-### Evidence-first AI and security tools for problems the world underserves — Arabic language, extreme heat, software trust.
+### Evidence-first AI and security tools for problems the world underserves — Arabic language, extreme heat, flash floods, software trust.
 
 Code can be forked. Trust, publish rights, and clean data cannot. I build
 Python tools that measure those invisible dependencies — and publish the
@@ -11,6 +11,7 @@ tests, the unknowns, and the failure cases alongside the results.
 | [Unforkable Audit](https://github.com/sharifalmahmodi/unforkable-audit) — who can actually ship a fix if a maintainer disappears? | 239 tests · 222-package pre-registered benchmark · 71/78 critical findings human-validated, all true |
 | [Wuduh](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) — Arabic plain-language release gate | BAREC test MAE 1.695 · QWK 0.711 · within-2 levels 76.5% · 19 tests, CI green |
 | [HeatShift Guard](https://github.com/sharifalmahmodi/heatshift-guard) — plan shifts around measured heat, not a fixed clock | Held-out-city WBGT MAE 0.69 °C (0.26 with wind) · 960-day policy backtest: 19.7 vs 284.3 violation-min/day · 22 tests |
+| [WadiShield](https://github.com/sharifalmahmodi/wadishield) — should this dry wadi crossing close today? | Leave-one-basin-out AUC 0.949 on 24 real USGS arid gauges (182,602 days) · closure policy catches 74–83% of flash surges alerting 5.8–7.0% of days · 13 tests, CI green |
 | [OpenAPI Impact Guardian](https://github.com/sharifalmahmodi/openapi-impact-guardian) — who does your API change break? | 84 rules · 103 tests · GitHub REST snapshots: 1,961 findings, 211 breaking |
 | [OSS Supply Chain Guardian](https://github.com/sharifalmahmodi/oss-supply-chain-guardian) | 5 ecosystems · OSV matching · SBOM/SARIF · 151 advisories on a real run |
 
@@ -61,6 +62,18 @@ and prints an English + Arabic RTL supervisor sheet. Held-out cities
 (Aden, Baghdad, Dhaka, Seville): MAE 0.69 °C cheap-input, 0.26 °C with
 wind, vs 3.47 °C for the simplified formula; coverage shortfall and the
 physics-estimated reference are disclosed, not hidden.
+
+**[WadiShield](https://github.com/sharifalmahmodi/wadishield)**
+— A dry wadi crossing can turn lethal from rain that fell upstream, out of
+sight, and most arid basins have no gauge. WadiShield turns daily rain into a
+calibrated flash-surge danger probability and a CLOSE / WATCH / OPEN decision,
+offline, with an Arabic RTL crossing sheet. Proven leave-one-basin-out on 24
+real USGS arid gauges (182,602 basin-days, instrument discharge labels):
+AUC 0.949 vs 0.883 for a 3-day-rain rule and 0.621 for unmodified SCS-CN
+runoff; its asymmetric-cost closure policy catches 74–83% of surges while
+alerting on 5.8–7.0% of days. The failing basin (AUC 0.382) is printed in
+the benchmark, not hidden; Arabian-wadi transfer is a pilot to validate, not
+a claim.
 
 **[OSS Supply Chain Guardian](https://github.com/sharifalmahmodi/oss-supply-chain-guardian)**
 — Inventories lockfiles across five ecosystems, matches pinned versions
