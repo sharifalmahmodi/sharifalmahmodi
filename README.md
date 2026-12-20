@@ -1,10 +1,18 @@
 # Sharif Al-Mahmodi
 
-### Evidence-first tools for software supply-chain security, APIs, and data quality.
+### Evidence-first AI and security tools for problems the world underserves — Arabic language, extreme heat, software trust.
 
 Code can be forked. Trust, publish rights, and clean data cannot. I build
 Python tools that measure those invisible dependencies — and publish the
 tests, the unknowns, and the failure cases alongside the results.
+
+| 60-second evidence | Measured |
+|---|---|
+| [Unforkable Audit](https://github.com/sharifalmahmodi/unforkable-audit) — who can actually ship a fix if a maintainer disappears? | 239 tests · 222-package pre-registered benchmark · 71/78 critical findings human-validated, all true |
+| [Wuduh](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) — Arabic plain-language release gate | BAREC test MAE 1.695 · QWK 0.711 · within-2 levels 76.5% · 19 tests, CI green |
+| [HeatShift Guard](https://github.com/sharifalmahmodi/heatshift-guard) — plan shifts around measured heat, not a fixed clock | Held-out-city WBGT MAE 0.69 °C (0.26 with wind) · 960-day policy backtest: 19.7 vs 284.3 violation-min/day · 22 tests |
+| [OpenAPI Impact Guardian](https://github.com/sharifalmahmodi/openapi-impact-guardian) — who does your API change break? | 84 rules · 103 tests · GitHub REST snapshots: 1,961 findings, 211 breaking |
+| [OSS Supply Chain Guardian](https://github.com/sharifalmahmodi/oss-supply-chain-guardian) | 5 ecosystems · OSV matching · SBOM/SARIF · 151 advisories on a real run |
 
 Final-year Information Technology student at Saba University, based in Sanaa,
 Yemen. I am building toward software security, AI, and data engineering,
@@ -36,6 +44,23 @@ No single continuity score, deliberately. A green number built on unknown
 publish authority would be worse than no number.
 
 ## Selected work
+
+**[Wuduh — Arabic Plain-Language Gate](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language)**
+— Arabic official text is written far above the reading level of the
+people it governs. Wuduh scores Arabic documents against the BAREC
+readability corpus and gates releases on a target level, with conformal
+intervals and an Arabic RTL report. Test MAE 1.695, QWK 0.711, within-2
+76.5% (majority baseline MAE 2.591); limits and failure cases in the repo.
+
+**[HeatShift Guard](https://github.com/sharifalmahmodi/heatshift-guard)**
+— 2.4 billion workers face excessive heat; Gulf midday bans are fixed-clock
+rules that stop safe mornings and miss dangerous humid evenings. HeatShift
+estimates WBGT from temperature/humidity/hour/latitude, plans against a
+conformal upper bound under ACGIH screening and jurisdiction stop rules,
+and prints an English + Arabic RTL supervisor sheet. Held-out cities
+(Aden, Baghdad, Dhaka, Seville): MAE 0.69 °C cheap-input, 0.26 °C with
+wind, vs 3.47 °C for the simplified formula; coverage shortfall and the
+physics-estimated reference are disclosed, not hidden.
 
 **[OSS Supply Chain Guardian](https://github.com/sharifalmahmodi/oss-supply-chain-guardian)**
 — Inventories lockfiles across five ecosystems, matches pinned versions
@@ -96,7 +121,7 @@ data analysis · software supply-chain security · PHP / Laravel
 
 ## Current focus
 
-A real-user pilot of Unforkable Audit, open-source software security, and
+A real-user pilot of Unforkable Audit, field validation of HeatShift Guard against a WBGT instrument, and
 finishing my final year. I would rather ship one tool that withstands
 engineers' questions than ten that only look finished.
 
