@@ -8,6 +8,7 @@ tests, the unknowns, and the failure cases alongside the results.
 
 | 60-second evidence | Measured |
 |---|---|
+| [SarfWazn](https://github.com/sharifalmahmodi/sarfwazn) — Remittance total-cost planning platform — SARFWAZN schedule optimizer, 1.72% vs 2.64% monthly cheapest on 1,775 real-price windows, hidden FX-margin audit, SDG 10.c analytics, Arabic console. | 1.72% vs 2.64% monthly cheapest on 1,775 real-price windows |
 | [LahjaFair](https://github.com/sharifalmahmodi/lahjafair) — dialect-fair Arabic LLM evaluation platform, DHABT budget allocation, sequential regression gate, leakage audit, Arabic console | DHABT gap RMSE 0.0410 vs 0.0437 · gate 67.3% detection at 2,005 items · scorecard 91/100 |
 | [Jalid ColdChain](https://github.com/sharifalmahmodi/jalid-coldchain) — logistics platform — cold-chain dispatch, JALID algorithm | 90.7% usable doses / 80.3% worst-band coverage on held-out benchmark (real OSM facilities + temperatures, simulation) |
 | [Rujoo Learn](https://github.com/sharifalmahmodi/rujoo-learn) — education platform for catch-up after interrupted schooling, RUJOO algorithm | AUC 0.734 on 283k real interactions · simulator +19.6% retained vs curriculum order (labelled simulation) · scorecard 99/100 |
