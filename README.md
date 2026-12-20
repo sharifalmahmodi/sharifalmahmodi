@@ -8,6 +8,7 @@ tests, the unknowns, and the failure cases alongside the results.
 
 | 60-second evidence | Measured |
 |---|---|
+| [Silsila Aid](https://github.com/sharifalmahmodi/silsila-aid) — beneficiary deduplication across charities without sharing names | AUC 0.994, sibling false-link 0.23%, CLK privacy matching |
 | [Jaryan](https://github.com/sharifalmahmodi/jaryan-sync) — giant offline-first sync system, JARYAN algorithm | 685 vs 379 FIFO measured value at 25% byte budget |
 |[MawjGate](https://github.com/sharifalmahmodi/mawjgate)— last-mile cyclone decision gate for Arabian Sea coasts | segment damaging-impact probability (IBTrACS since 1980, grouped AUC 0.922, leave-North-Indian-out 0.890), boat-recall/shelter gate, MARSA allocation, Arabic sheet |
 |[JaradGate](https://github.com/sharifalmahmodi/jaradgate) — desert-locust surge gate and QAFZA team/pesticide allocation before fledging | AUC 0.796 on 12,475 FAO obs; QAFZA backtest 0.145 vs 0.089 |
