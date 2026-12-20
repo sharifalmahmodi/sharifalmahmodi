@@ -8,6 +8,7 @@ tests, the unknowns, and the failure cases alongside the results.
 
 | 60-second evidence | Measured |
 |---|---|
+| [Siyaj سياج](https://github.com/sharifalmahmodi/siyaj-shield) — Arab brand-impersonation shield, TAQLID cross-script lookalike scoring | TAQLID AUC 0.998 vs 0.744 Levenshtein · scorecard 99/100 |
 | [Munawaba](https://github.com/sharifalmahmodi/munawaba-grid) — fair operations platform for ampere-subscription microgrids — MUNAWABA dispatch | worst feeder 69.4% vs 63.5% load-following across six Arab cities |
 | [Silsila Aid](https://github.com/sharifalmahmodi/silsila-aid) — beneficiary deduplication across charities without sharing names | AUC 0.994, sibling false-link 0.23%, CLK privacy matching |
 | [Jaryan](https://github.com/sharifalmahmodi/jaryan-sync) — giant offline-first sync system, JARYAN algorithm | 685 vs 379 FIFO measured value at 25% byte budget |
