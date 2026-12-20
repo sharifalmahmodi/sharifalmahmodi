@@ -13,6 +13,7 @@ tests, the unknowns, and the failure cases alongside the results.
 | [HeatShift Guard](https://github.com/sharifalmahmodi/heatshift-guard) — plan shifts around measured heat, not a fixed clock | Held-out-city WBGT MAE 0.69 °C (0.26 with wind) · 960-day policy backtest: 19.7 vs 284.3 violation-min/day · 22 tests |
 | [WadiShield](https://github.com/sharifalmahmodi/wadishield) — should this dry wadi crossing close today? | Leave-one-basin-out AUC 0.949 on 24 real USGS arid gauges (182,602 days) · closure policy catches 74–83% of flash surges alerting 5.8–7.0% of days · 13 tests, CI green |
 | [FajrGate](https://github.com/sharifalmahmodi/fajrgate) — dust, fog or rain tomorrow: close school, delay, or normal day? | Leave-one-station-out AUC dust 0.817 / fog 0.910 / rain 0.953 on 94,579 real METAR station-days · MAFRAQ triage beats single-threshold policy · 26 tests |
+| [SakanGate](https://github.com/sharifalmahmodi/sakangate) — aftershock-window re-occupancy and inspection-crew gate | AUC 0.798 on 890 sequences; SAKAN backtest 0.550 vs 0.472 |
 | [OpenAPI Impact Guardian](https://github.com/sharifalmahmodi/openapi-impact-guardian) — who does your API change break? | 84 rules · 103 tests · GitHub REST snapshots: 1,961 findings, 211 breaking |
 | [OSS Supply Chain Guardian](https://github.com/sharifalmahmodi/oss-supply-chain-guardian) | 5 ecosystems · OSV matching · SBOM/SARIF · 151 advisories on a real run |
 
