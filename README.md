@@ -1,6 +1,6 @@
 # Sharif Al-Mahmodi
 
-### Evidence-first AI and security tools for problems the world underserves — Arabic language, extreme heat, flash floods, dust and fog, software trust.
+### Evidence-first giant systems for problems the world underserves — Arabic AI, water, energy, health, education, security and software trust. Every claim measured, every limit printed.
 
 Code can be forked. Trust, publish rights, and clean data cannot. I build
 Python tools that measure those invisible dependencies — and publish the
@@ -8,6 +8,7 @@ tests, the unknowns, and the failure cases alongside the results.
 
 | 60-second evidence | Measured |
 |---|---|
+| [Tanawub](https://github.com/sharifalmahmodi/tanawub-water) — intermittent water supply zone-rotation platform, TANAWUB tank-aware schedule optimiser, Arabic console | worst-decile 237.9 vs 185.5 L/capita/week (+28.3%), schedule-only 192.5 · EPANET Net3 benchmark, modelled households, no utility pilot claimed |
 | [Ihtiyat](https://github.com/sharifalmahmodi/ihtiyat-meds) — medicine-continuity buffer-stock platform, IHTIYAT optimiser | -31.6% interrupted patient-days vs uniform cover · fragility AUC 0.794 |
 | [SarfWazn](https://github.com/sharifalmahmodi/sarfwazn) — Remittance total-cost planning platform — SARFWAZN schedule optimizer, 1.72% vs 2.64% monthly cheapest on 1,775 real-price windows, hidden FX-margin audit, SDG 10.c analytics, Arabic console. | 1.72% vs 2.64% monthly cheapest on 1,775 real-price windows |
 | [LahjaFair](https://github.com/sharifalmahmodi/lahjafair) — dialect-fair Arabic LLM evaluation platform, DHABT budget allocation, sequential regression gate, leakage audit, Arabic console | DHABT gap RMSE 0.0410 vs 0.0437 · gate 67.3% detection at 2,005 items · scorecard 91/100 |
@@ -173,9 +174,7 @@ data analysis · software supply-chain security · PHP / Laravel
 
 ## Current focus
 
-A real-user pilot of Unforkable Audit, field validation of HeatShift Guard against a WBGT instrument, and
-finishing my final year. I would rather ship one tool that withstands
-engineers' questions than ten that only look finished.
+Piloting the strongest systems with real users (Siyaj brand shield, Silsila Aid charity dedup, Tanawub water rotation), keeping every flagship's CI/tests/benchmarks green, and finishing my final year. I would rather ship one system that withstands engineers' questions than ten that only look finished.
 
 **Contact:** sharriiff7155@gmail.com · Sanaa, Yemen (UTC+3)
 
