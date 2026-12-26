@@ -21,14 +21,16 @@ tests, the unknowns, and the failure cases alongside the results.
 |[MawjGate](https://github.com/sharifalmahmodi/mawjgate)— last-mile cyclone decision gate for Arabian Sea coasts | segment damaging-impact probability (IBTrACS since 1980, grouped AUC 0.922, leave-North-Indian-out 0.890), boat-recall/shelter gate, MARSA allocation, Arabic sheet · 28 tests · v0.4.0 |
 |[JaradGate](https://github.com/sharifalmahmodi/jaradgate) — desert-locust surge gate and QAFZA team/pesticide allocation before fledging | AUC 0.796 on 12,475 FAO obs; QAFZA backtest 0.145 vs 0.089 · 29 tests · v0.4.0 |
 | [BirGate](https://github.com/sharifalmahmodi/birgate) — which wells go dry in 180 days, and which village gets the crew first? | Leave-well-out AUC 0.883 on 1,609 real USGS wells (31,477 samples) · NAWBA crew allocation beats probability-only order in 48-snapshot backtest (0.276 vs 0.244) · Arabic well sheet · 22 tests · v0.4.0 |
-| [Unforkable Audit](https://github.com/sharifalmahmodi/unforkable-audit) — who can actually ship a fix if a maintainer disappears? | 239 tests · 222-package pre-registered benchmark · 71/78 critical findings human-validated, all true |
+| [Unforkable Audit](https://github.com/sharifalmahmodi/unforkable-audit) — who can actually ship a fix if a maintainer disappears? | 253 tests · v0.3.0 lockfile coverage (uv/poetry/yarn/pnpm, 5 real lockfiles recovered in full) · 222-package pre-registered benchmark · 71/78 critical findings human-validated, all true |
 | [Wuduh](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) — Arabic plain-language release gate | BAREC test MAE 1.695 · QWK 0.711 · within-2 levels 76.5% · 19 tests, CI green |
 | [HeatShift Guard](https://github.com/sharifalmahmodi/heatshift-guard) — plan shifts around measured heat, not a fixed clock | Held-out-city WBGT MAE 0.69 °C (0.26 with wind) · 960-day policy backtest: 19.7 vs 284.3 violation-min/day · 35 tests · v0.4.0 |
 | [WadiShield](https://github.com/sharifalmahmodi/wadishield) — should this dry wadi crossing close today? | Leave-one-basin-out AUC 0.949 on 24 real USGS arid gauges (182,602 days) · closure policy catches 74–83% of flash surges alerting 5.8–7.0% of days · 28 tests · v0.4.0, CI green |
 | [FajrGate](https://github.com/sharifalmahmodi/fajrgate) — dust, fog or rain tomorrow: close school, delay, or normal day? | Leave-one-station-out AUC dust 0.817 / fog 0.910 / rain 0.953 on 94,579 real METAR station-days · MAFRAQ triage beats single-threshold policy · 38 tests · v0.4.0 |
 | [SakanGate](https://github.com/sharifalmahmodi/sakangate) — aftershock-window re-occupancy and inspection-crew gate | AUC 0.798 on 890 sequences; SAKAN backtest 0.550 vs 0.472 · 31 tests · v0.4.0 |
-| [OpenAPI Impact Guardian](https://github.com/sharifalmahmodi/openapi-impact-guardian) — who does your API change break? | 84 rules · 103 tests · GitHub REST snapshots: 1,961 findings, 211 breaking |
-| [OSS Supply Chain Guardian](https://github.com/sharifalmahmodi/oss-supply-chain-guardian) | 5 ecosystems · OSV matching · SBOM/SARIF · 151 advisories on a real run |
+| [OpenAPI Impact Guardian](https://github.com/sharifalmahmodi/openapi-impact-guardian) — who does your API change break? | 101 rules · 116 tests · v1.2.0 incl. webhooks/callbacks/response-header schemas · GitHub REST snapshots: 1,961 findings, 211 breaking |
+| [OSS Supply Chain Guardian](https://github.com/sharifalmahmodi/oss-supply-chain-guardian) | 5 ecosystems · OSV matching · SBOM/SARIF · 151 advisories on a real run · 35 tests · v1.2.0 strict policy contract (expiring allowlist exceptions enforced) |
+| [Data Quality Guardian](https://github.com/sharifalmahmodi/data-quality-guardian) — dataset profiling and rules gate before the dashboard | real METAR runs (Riyadh 88,467 rows, Aden 17,597) · 32 tests · v0.4.0 |
+| [Semantic Retrieval Lab](https://github.com/sharifalmahmodi/semantic-retrieval-lab) — hybrid TF-IDF+BM25 with abstention, English + Arabic | Arabic Recall@1 0.750 / MRR 0.812 (legacy 0.000) · 10 tests · v1.1.0 |
 
 Final-year Information Technology student at Saba University, based in Sanaa,
 Yemen. I am building toward software security, AI, and data engineering,
@@ -50,7 +52,7 @@ drill, and with *unknown* shown explicitly instead of hidden inside a score.
 
 | Evidence, not adjectives | Measured |
 |---|---|
-| Offline test suite | **239 tests**; CI matrix Python 3.10–3.12 |
+| Offline test suite | **253 tests**; CI matrix Python 3.10–3.12; v0.3.0 parses uv/poetry/yarn/pnpm lockfiles (81/81, 77/77, 2048/2048, 1867/1867, 2220/2220 pairs recovered on five real public lockfiles) |
 | Pre-registered benchmark | **222 real packages** (110 npm, 112 PyPI), design frozen before collection |
 | Registry records collected | **222 / 222**, 433 findings, byte-identical offline replay |
 | Human validation | **71 of 78 critical findings checked by hand — all 71 true** |
@@ -119,13 +121,13 @@ limits are printed in the README, not buried.
 — Inventories lockfiles across five ecosystems, matches pinned versions
 against OSV.dev, and scores risk explainably: every point has a named
 reason. CycloneDX SBOM, SARIF, HTML report, CI policy with expiring
-exceptions. Standard library only, 22 offline tests. Real run: 9 packages,
+exceptions. Standard library only, 35 offline tests; v1.2.0 refuses malformed policies by field name and enforces allowlist reason + expiry. Real run: 9 packages,
 **151 de-duplicated advisories**, policy gate failed as it should.
 
 **[OpenAPI Impact Guardian](https://github.com/sharifalmahmodi/openapi-impact-guardian)**
 — Know who an API change breaks before you ship it. A direction-aware
-semantic diff (**84 rules**) joined with privacy-safe traffic aggregates,
-declared consumers, and recorded-payload verification. **103 offline
+semantic diff (**101 rules**, incl. webhooks, callbacks and response-header schemas since v1.2.0) joined with privacy-safe traffic aggregates,
+declared consumers, and recorded-payload verification. **116 offline
 tests.** Measured on two commit-pinned snapshots of GitHub's own REST API,
 367 days apart: **1,301 operations, 1,961 findings, 211 breaking**.
 
@@ -133,12 +135,12 @@ tests.** Measured on two commit-pinned snapshots of GitHub's own REST API,
 — `dqguard` profiles a dataset before it reaches a dashboard: missing
 values, duplicates, text-typed numbers, outliers, category drift, and
 version-to-version comparison, with a transparent score a pipeline can
-gate on. v0.2.0, 17 tests. It caught 806 silently shifted rows in a public
+gate on. v0.4.0, 32 tests; malformed rules documents are refused by field name instead of silently ignored. It caught 806 silently shifted rows in a public
 Superstore mirror that a spreadsheet scroll would never show.
 
 **[Semantic Retrieval Lab](https://github.com/sharifalmahmodi/semantic-retrieval-lab)**
 — Hybrid TF-IDF + BM25 with reciprocal rank fusion, a coverage-based
-abstention guardrail, and an offline evaluation harness. Recall@3 and MRR
+abstention guardrail, and an offline evaluation harness. v1.1.0 adds Arabic retrieval (30 Arabic Wikipedia intros, 23 labelled paraphrase queries: Recall@1 0.750, MRR 0.812, where the legacy tokenizer scored 0.000 by deleting Arabic; 10 tests). Recall@3 and MRR
 1.000 on its small labelled set — scoped in the README as proof of harness
 behaviour, not production quality.
 
